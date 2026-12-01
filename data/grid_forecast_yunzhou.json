@@ -1,0 +1,67 @@
+{
+  "city": "云州市",
+  "station": "云州市气象台",
+  "issue_time": "2026-12-02T17:00:00+08:00",
+  "issue_text": "2026年12月2日17时",
+  "forecast_date": "2026-12-03",
+  "forecast_date_text": "12月3日",
+  "period_text": "明天",
+  "valid_window": "2026-12-03 08:00 至 2026-12-04 08:00",
+  "note": "演示用虚构城市数据。每个区县含若干格点预报；is_representative=true 为区县播报代表格点（城关/国家站），播报口径的气温、风向、降水概率、降水量、天气现象取代表格点，风力区间取本区县全部格点蒲福级数的最小/最大值（样例中跨度均为相邻两级）。",
+  "districts": [
+    {
+      "name": "云城区",
+      "seat": "云城街道国家站",
+      "grid_points": [
+        {"id": "YC-01", "lon": 113.21, "lat": 23.14, "is_representative": true, "tmax": 19.0, "tmin": 12.0, "wind_dir": "东北", "wind_grade": 3, "pop": 15, "precip_mm": 0.0, "weather": "晴转多云"},
+        {"id": "YC-02", "lon": 113.30, "lat": 23.20, "is_representative": false, "tmax": 18.5, "tmin": 11.5, "wind_dir": "东北", "wind_grade": 4, "pop": 18, "precip_mm": 0.1, "weather": "多云"},
+        {"id": "YC-03", "lon": 113.10, "lat": 23.05, "is_representative": false, "tmax": 17.0, "tmin": 10.0, "wind_dir": "东北", "wind_grade": 4, "pop": 22, "precip_mm": 0.2, "weather": "多云"}
+      ]
+    },
+    {
+      "name": "河阳区",
+      "seat": "河阳街道国家站",
+      "grid_points": [
+        {"id": "HY-01", "lon": 113.42, "lat": 23.28, "is_representative": true, "tmax": 18.0, "tmin": 13.0, "wind_dir": "东北", "wind_grade": 4, "pop": 35, "precip_mm": 0.5, "weather": "多云，局部短时阵雨"},
+        {"id": "HY-02", "lon": 113.50, "lat": 23.35, "is_representative": false, "tmax": 17.5, "tmin": 12.5, "wind_dir": "东北", "wind_grade": 5, "pop": 40, "precip_mm": 1.0, "weather": "多云有阵雨"},
+        {"id": "HY-03", "lon": 113.35, "lat": 23.20, "is_representative": false, "tmax": 18.0, "tmin": 13.0, "wind_dir": "东北", "wind_grade": 5, "pop": 30, "precip_mm": 0.3, "weather": "多云"}
+      ]
+    },
+    {
+      "name": "青溪县",
+      "seat": "清溪镇国家站",
+      "grid_points": [
+        {"id": "QX-01", "lon": 112.88, "lat": 23.42, "is_representative": true, "tmax": 11.0, "tmin": 6.0, "wind_dir": "西北", "wind_grade": 2, "pop": 75, "precip_mm": 16.0, "weather": "中雨"},
+        {"id": "QX-02", "lon": 112.80, "lat": 23.55, "is_representative": false, "tmax": 8.0, "tmin": 3.0, "wind_dir": "西北", "wind_grade": 3, "pop": 85, "precip_mm": 22.0, "weather": "中雨转大雨"},
+        {"id": "QX-03", "lon": 112.95, "lat": 23.35, "is_representative": false, "tmax": 10.0, "tmin": 5.0, "wind_dir": "西北", "wind_grade": 3, "pop": 70, "precip_mm": 12.0, "weather": "中雨"}
+      ]
+    },
+    {
+      "name": "松山县",
+      "seat": "松山县城关站",
+      "grid_points": [
+        {"id": "SS-01", "lon": 113.05, "lat": 23.62, "is_representative": true, "tmax": 9.0, "tmin": 2.0, "wind_dir": "北", "wind_grade": 3, "pop": 80, "precip_mm": 6.0, "weather": "小雨"},
+        {"id": "SS-02", "lon": 112.98, "lat": 23.72, "is_representative": false, "tmax": 7.0, "tmin": 0.0, "wind_dir": "北", "wind_grade": 4, "pop": 90, "precip_mm": 9.0, "weather": "小雨"},
+        {"id": "SS-03", "lon": 113.12, "lat": 23.55, "is_representative": false, "tmax": 9.5, "tmin": 2.5, "wind_dir": "北风", "wind_grade": 4, "pop": 75, "precip_mm": 5.0, "weather": "小雨"}
+      ]
+    },
+    {
+      "name": "临港县",
+      "seat": "临港港务站",
+      "grid_points": [
+        {"id": "LG-01", "lon": 113.62, "lat": 23.12, "is_representative": true, "tmax": 17.0, "tmin": 11.0, "wind_dir": "东", "wind_grade": 2, "pop": 25, "precip_mm": 0.2, "weather": "多云"},
+        {"id": "LG-02", "lon": 113.70, "lat": 23.08, "is_representative": false, "tmax": 16.5, "tmin": 10.5, "wind_dir": "东", "wind_grade": 3, "pop": 30, "precip_mm": 0.5, "weather": "多云"},
+        {"id": "LG-03", "lon": 113.55, "lat": 23.18, "is_representative": false, "tmax": 17.5, "tmin": 11.5, "wind_dir": "东南", "wind_grade": 3, "pop": 20, "precip_mm": 0.1, "weather": "多云"}
+      ]
+    },
+    {
+      "name": "栖霞市",
+      "seat": "栖霞街道国家站",
+      "grid_points": [
+        {"id": "QXJ-01", "lon": 113.85, "lat": 23.30, "is_representative": true, "tmax": 20.0, "tmin": 10.0, "wind_dir": "南", "wind_grade": 3, "pop": 10, "precip_mm": 0.0, "weather": "晴"},
+        {"id": "QXJ-02", "lon": 113.92, "lat": 23.38, "is_representative": false, "tmax": 19.0, "tmin": 9.0, "wind_dir": "南", "wind_grade": 4, "pop": 12, "precip_mm": 0.0, "weather": "晴"},
+        {"id": "QXJ-03", "lon": 113.78, "lat": 23.22, "is_representative": false, "tmax": 20.5, "tmin": 10.5, "wind_dir": "南", "wind_grade": 3, "pop": 8, "precip_mm": 0.0, "weather": "晴"}
+      ]
+    }
+  ]
+}

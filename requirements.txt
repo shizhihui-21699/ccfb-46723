@@ -1,0 +1,10 @@
+# 天气预报播报稿生成与合规校验服务
+#
+# 本项目**只使用 Python 3.9+ 标准库**（http.server / urllib / json / re /
+# dataclasses / unittest 等），内网隔离环境无需 pip install 任何第三方包。
+#
+# 如台里后续要接入真实模型网关，也不需要额外依赖：
+# 客户端按 OpenAI 兼容协议（POST /v1/chat/completions）用标准库实现，
+# 可直接对接本机/内网的 vLLM、Ollama、xinference、one-api 等服务。
+#
+# 运行测试：python3 -m unittest discover -s tests -p "test_*.py"
